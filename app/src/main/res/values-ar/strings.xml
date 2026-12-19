@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كاميرا Z</string>
+
+    <!-- Modes -->
+    <string name="mode_photo">صورة</string>
+    <string name="mode_video">فيديو</string>
+    <string name="mode_portrait">بورتريه</string>
+    <string name="mode_night">ليلي</string>
+    <string name="mode_pro">احترافي</string>
+    <string name="mode_panorama">بانوراما</string>
+    <string name="mode_slow_motion">حركة بطيئة</string>
+    <string name="mode_timelapse">تسريع زمني</string>
+    <string name="mode_macro">ماكرو</string>
+    <string name="mode_document">مستند</string>
+    <string name="mode_qr">ماسح QR</string>
+
+    <!-- Top controls & Accessibility -->
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_flash">وضع الفلاش</string>
+    <string name="cd_timer">المؤقت الذاتي</string>
+    <string name="cd_aspect_ratio">نسبة الأبعاد</string>
+    <string name="cd_filters">الفلاتر</string>
+    <string name="cd_hdr">تبديل HDR</string>
+    <string name="cd_grid">شبكة التكوين</string>
+    <string name="cd_horizon">ميزان الأفق</string>
+    <string name="cd_switch_camera">تبديل الكاميرا</string>
+    <string name="cd_shutter">التقاط</string>
+    <string name="cd_record">تسجيل فيديو</string>
+    <string name="cd_stop_recording">إيقاف التسجيل</string>
+    <string name="cd_pause_recording">إيقاف مؤقت</string>
+    <string name="cd_resume_recording">استئناف التسجيل</string>
+    <string name="cd_gallery">فتح المعرض</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_favorite">مفضلة</string>
+    <string name="cd_share">مشاركة</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_info">تفاصيل الوسائط</string>
+    <string name="cd_torch">المصباح</string>
+    <string name="cd_histogram">مدرج تكراري</string>
+    <string name="cd_focus_peaking">تحديد التركيز</string>
+    <string name="cd_reset">إعادة للتلقائي</string>
+    <string name="cd_copy">نسخ</string>
+    <string name="cd_open_link">فتح الرابط</string>
+
+    <!-- Flash -->
+    <string name="flash_off">إيقاف</string>
+    <string name="flash_on">تشغيل</string>
+    <string name="flash_auto">تلقائي</string>
+    <string name="flash_torch">مصباح</string>
+
+    <!-- Timer -->
+    <string name="timer_off">إيقاف</string>
+    <string name="timer_3s">3 ث</string>
+    <string name="timer_5s">5 ث</string>
+    <string name="timer_10s">10 ث</string>
+
+    <!-- Grid -->
+    <string name="grid_off">إيقاف</string>
+    <string name="grid_thirds">3×3</string>
+    <string name="grid_golden">ذهبية</string>
+    <string name="grid_square">مربع</string>
+
+    <!-- Filters -->
+    <string name="filter_none">أصلي</string>
+    <string name="filter_vivid">حيوي</string>
+    <string name="filter_mono">أحادي</string>
+    <string name="filter_warm">دافئ</string>
+    <string name="filter_cool">بارد</string>
+    <string name="filter_cinematic">سينمائي</string>
+    <string name="filter_film">فيلم</string>
+
+    <!-- Pro controls -->
+    <string name="pro_badge">احترافي</string>
+    <string name="pro_iso">ISO</string>
+    <string name="pro_shutter">الغالق</string>
+    <string name="pro_ev">التعريض</string>
+    <string name="pro_focus">التركيز</string>
+    <string name="pro_wb">البياض</string>
+    <string name="pro_auto">تلقائي</string>
+    <string name="pro_raw">RAW</string>
+    <string name="pro_raw_jpg">RAW+JPG</string>
+    <string name="pro_jpg">JPG</string>
+    <string name="pro_histogram">مدرج</string>
+    <string name="pro_peaking">ذروة</string>
+    <string name="pro_wb_auto">تلقائي</string>
+    <string name="pro_wb_daylight">نهار</string>
+    <string name="pro_wb_cloudy">غائم</string>
+    <string name="pro_wb_tungsten">تنجستن</string>
+    <string name="pro_wb_fluorescent">فلورسنت</string>
+    <string name="pro_wb_shade">ظل</string>
+    <string name="pro_manual_unavailable">التحكم اليدوي في المستشعر غير متاح من عتاد هذه الكاميرا.</string>
+    <string name="pro_raw_unavailable">التقاط RAW/DNG غير مدعوم على هذه العدسة.</string>
+    <string name="pro_focus_unavailable">التركيز اليدوي غير مدعوم على هذه العدسة.</string>
+    <string name="pro_focus_near">ماكرو</string>
+    <string name="pro_focus_far">∞</string>
+    <string name="pro_telemetry_unavailable">تعريض تلقائي</string>
+
+    <!-- Video / Recording -->
+    <string name="video_switching_camera">جارٍ تبديل العدسة…</string>
+    <string name="video_merging_segments">جارٍ دمج المقاطع…</string>
+    <string name="video_switch_segment_note">يتم التبديل بدمج المقاطع كبديل موثوق</string>
+    <string name="video_paused">موقف</string>
+    <string name="video_audio_off">بلا صوت</string>
+    <string name="video_slowmo_hw">سرعة عالية</string>
+    <string name="video_slowmo_fallback">بديل برمجي</string>
+    <string name="video_timelapse_encoding">جارٍ ترميز الفيديو الزمني…</string>
+    <string name="video_timelapse_frames">%1$d إطار</string>
+    <string name="video_burst_count">تتابع %1$d</string>
+
+    <!-- Creative modes -->
+    <string name="panorama_hint">حرّك الهاتف ببطء واضغط للالتقاط لكل إطار</string>
+    <string name="panorama_stitching">جارٍ دمج البانوراما…</string>
+    <string name="panorama_finish">حفظ</string>
+    <string name="panorama_frames">%1$d / %2$d</string>
+    <string name="doc_detected">تم اكتشاف مستند — اضغط للقص والتحسين</string>
+    <string name="doc_searching">ضع المستند داخل الإطار</string>
+    <string name="doc_saved">تم حفظ المستند المحسّن في المعرض</string>
+    <string name="qr_searching">وجّه الكاميرا نحو رمز QR أو باركود</string>
+    <string name="qr_copied">تم النسخ إلى الحافظة</string>
+    <string name="qr_type_url">رابط</string>
+    <string name="qr_type_text">نص</string>
+    <string name="qr_type_wifi">واي فاي</string>
+    <string name="macro_hint">وضع التركيز القريب نشط</string>
+    <string name="macro_fallback">تكبير قريب رقمي (لا توجد عدسة ماكرو مستقلة)</string>
+    <string name="extension_active">إضافة %1$s العتادية نشطة</string>
+    <string name="extension_fallback">بديل المعالجة القياسية</string>
+    <string name="hdr_on">HDR نشط</string>
+    <string name="hdr_off">HDR</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_title">يلزم إذن الكاميرا</string>
+    <string name="perm_camera_body">تستخدم كاميرا Z عدسة جهازك فقط لالتقاط الصور والفيديو ومسح الرموز محلياً. لا تغادر وسائطك هاتفك أبداً إلا إذا شاركتها بنفسك.</string>
+    <string name="perm_grant">منح الإذن</string>
+    <string name="perm_open_settings">فتح إعدادات التطبيق</string>
+    <string name="perm_audio_needed">إذن الميكروفون يتيح تسجيل الصوت مع الفيديو.</string>
+
+    <!-- Errors & Status -->
+    <string name="error_camera_unavailable">الكاميرا غير متاحة حالياً أو قيد الاستخدام من تطبيق آخر.</string>
+    <string name="error_storage_low">المساحة التخزينية منخفضة. حرّر مساحة قبل الالتقاط.</string>
+    <string name="error_capture_failed">فشل الالتقاط: %1$s</string>
+    <string name="error_recording_failed">فشل التسجيل: %1$s</string>
+    <string name="saved_photo">تم حفظ الصورة</string>
+    <string name="saved_raw_photo">تم حفظ RAW+JPG</string>
+    <string name="saved_video">تم حفظ الفيديو</string>
+    <string name="saved_panorama">تم حفظ البانوراما</string>
+    <string name="saved_timelapse">تم حفظ التسريع الزمني</string>
+    <string name="status_preview_starting">جارٍ تهيئة العدسة…</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">المعرض</string>
+    <string name="gallery_tab_all">الكل</string>
+    <string name="gallery_tab_photos">الصور</string>
+    <string name="gallery_tab_videos">الفيديو</string>
+    <string name="gallery_tab_albums">الألبومات</string>
+    <string name="gallery_tab_favorites">المفضلة</string>
+    <string name="gallery_empty_title">لا توجد لقطات بعد</string>
+    <string name="gallery_empty_body">ستظهر الصور ومقاطع الفيديو الملتقطة بكاميرا Z هنا فوراً.</string>
+    <string name="gallery_empty_fav_title">لا توجد مفضلة</string>
+    <string name="gallery_empty_fav_body">اضغط على رمز القلب لحفظ أي صورة أو فيديو هنا.</string>
+    <string name="gallery_error">تعذّر تحميل مكتبة الوسائط.</string>
+    <string name="gallery_retry">إعادة المحاولة</string>
+    <string name="gallery_items_count">%1$d عنصر</string>
+    <string name="delete_confirm_title">حذف هذا العنصر؟</string>
+    <string name="delete_confirm_body">سيتم حذف الملف نهائياً من تخزين جهازك.</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_ok">حسناً</string>
+    <string name="action_done">تم</string>
+    <string name="action_copy_report">نسخ التقرير</string>
+    <string name="exif_title">معلومات الوسائط</string>
+    <string name="exif_resolution">الدقة</string>
+    <string name="exif_size">حجم الملف</string>
+    <string name="exif_date">التاريخ</string>
+    <string name="exif_camera">الجهاز</string>
+    <string name="exif_iso">ISO</string>
+    <string name="exif_shutter">سرعة الغالق</string>
+    <string name="exif_aperture">فتحة العدسة</string>
+    <string name="exif_focal">البعد البؤري</string>
+    <string name="exif_location">الموقع</string>
+    <string name="exif_path">المسار</string>
+    <string name="exif_duration">المدة</string>
+    <string name="exif_mime">الصيغة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_cat_appearance">المظهر</string>
+    <string name="settings_cat_photo">الصور</string>
+    <string name="settings_cat_video">الفيديو</string>
+    <string name="settings_cat_pro">الوضع الاحترافي</string>
+    <string name="settings_cat_general">عام</string>
+
+    <string name="settings_theme">السمة</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+
+    <string name="settings_photo_quality">جودة JPEG</string>
+    <string name="quality_high">عالية (95%)</string>
+    <string name="quality_balanced">متوازنة (85%)</string>
+    <string name="quality_compact">صغيرة (72%)</string>
+    <string name="settings_resolution">دقة الصور</string>
+    <string name="res_max">أعلى دقة مدعومة</string>
+    <string name="settings_timer">المؤقت الذاتي</string>
+    <string name="settings_grid">شبكة التكوين</string>
+    <string name="settings_horizon">ميزان الأفق</string>
+    <string name="settings_mirror_front">حفظ صور السيلفي معكوسة</string>
+    <string name="settings_capture_feedback">اهتزاز عند الالتقاط</string>
+    <string name="settings_geotag">إضافة الموقع الجغرافي (اختياري)</string>
+    <string name="settings_geotag_sub">متوقف افتراضياً. يستخدم موقعاً تقريبياً.</string>
+
+    <string name="settings_video_quality">دقة الفيديو</string>
+    <string name="settings_video_fps">معدل الإطارات المفضّل</string>
+    <string name="settings_video_stab">تثبيت الفيديو</string>
+    <string name="settings_video_audio">تسجيل الصوت</string>
+    <string name="settings_timelapse_interval">فاصل التسريع الزمني</string>
+
+    <string name="settings_pro_histogram">إظهار المدرج التكراري</string>
+    <string name="settings_pro_peaking">إظهار تحديد التركيز</string>
+    <string name="settings_pro_raw">التقاط RAW+JPG عند الدعم</string>
+
+    <string name="settings_save_location">مكان الحفظ</string>
+    <string name="settings_save_location_value">DCIM/ZCamera و Movies/ZCamera</string>
+    <string name="settings_storage">المساحة المتاحة</string>
+    <string name="settings_storage_detail">%1$s متاحة من أصل %2$s</string>
+    <string name="settings_permissions">الأذونات</string>
+    <string name="settings_permissions_sub">إدارة الكاميرا والميكروفون والموقع</string>
+    <string name="settings_capabilities">قدرات الكاميرا والتشخيص</string>
+    <string name="settings_capabilities_sub">فحص مستويات Camera2 والعدسات وحالة الميزات</string>
+    <string name="settings_about">حول كاميرا Z</string>
+    <string name="settings_about_body">كاميرا Z الإصدار 1.0.0\nكاميرا أندرويد أصلية مبنية على CameraX و Camera2.\nتبقى جميع الوسائط محلياً على جهازك.</string>
+
+    <!-- Capabilities -->
+    <string name="caps_title">قدرات الجهاز</string>
+    <string name="caps_device_header">ملف العتاد</string>
+    <string name="caps_camera_header">عدسات الكاميرا (%1$d)</string>
+    <string name="caps_matrix_header">حالة الميزات</string>
+    <string name="caps_status_implemented">مُنفَّذ</string>
+    <string name="caps_status_verified">مُتحقَّق</string>
+    <string name="caps_status_unsupported">غير مدعوم</string>
+    <string name="caps_status_fallback">بديل</string>
+    <string name="caps_lens_back">خلفية</string>
+    <string name="caps_lens_front">أمامية</string>
+    <string name="caps_lens_external">خارجية</string>
+    <string name="caps_hw_level">مستوى العتاد</string>
+    <string name="caps_manual_sensor">مستشعر يدوي</string>
+    <string name="caps_raw_dng">RAW/DNG</string>
+    <string name="caps_zoom">مدى التقريب</string>
+    <string name="caps_iso_range">مدى ISO</string>
+    <string name="caps_exposure_range">زمن التعريض</string>
+    <string name="caps_min_focus">أدنى مسافة تركيز</string>
+    <string name="caps_max_photo">أقصى دقة صور</string>
+    <string name="caps_max_video">أقصى دقة فيديو</string>
+    <string name="caps_high_speed">سرعة عالية FPS</string>
+    <string name="caps_concurrent">كاميرات متزامنة</string>
+    <string name="caps_extensions">الإضافات</string>
+    <string name="caps_yes">نعم</string>
+    <string name="caps_no">لا</string>
+    <string name="caps_none">لا يوجد</string>
+    <string name="caps_copied">تم نسخ تقرير التشخيص</string>
+</resources>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Z Camera</string>
+
+    <!-- Modes -->
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_portrait">PORTRAIT</string>
+    <string name="mode_night">NIGHT</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_panorama">PANORAMA</string>
+    <string name="mode_slow_motion">SLOW-MO</string>
+    <string name="mode_timelapse">HYPERLAPSE</string>
+    <string name="mode_macro">MACRO</string>
+    <string name="mode_document">DOC SCAN</string>
+    <string name="mode_qr">QR SCAN</string>
+
+    <!-- Top controls & Accessibility -->
+    <string name="cd_settings">Settings</string>
+    <string name="cd_flash">Flash mode</string>
+    <string name="cd_timer">Self timer</string>
+    <string name="cd_aspect_ratio">Aspect ratio</string>
+    <string name="cd_filters">Filters</string>
+    <string name="cd_hdr">HDR toggle</string>
+    <string name="cd_grid">Grid overlay</string>
+    <string name="cd_horizon">Horizon level</string>
+    <string name="cd_switch_camera">Switch camera</string>
+    <string name="cd_shutter">Capture</string>
+    <string name="cd_record">Record video</string>
+    <string name="cd_stop_recording">Stop recording</string>
+    <string name="cd_pause_recording">Pause recording</string>
+    <string name="cd_resume_recording">Resume recording</string>
+    <string name="cd_gallery">Open gallery</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_info">Media details</string>
+    <string name="cd_torch">Torch</string>
+    <string name="cd_histogram">Histogram</string>
+    <string name="cd_focus_peaking">Focus peaking</string>
+    <string name="cd_reset">Reset to Auto</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_open_link">Open link</string>
+
+    <!-- Flash -->
+    <string name="flash_off">Off</string>
+    <string name="flash_on">On</string>
+    <string name="flash_auto">Auto</string>
+    <string name="flash_torch">Torch</string>
+
+    <!-- Timer -->
+    <string name="timer_off">Off</string>
+    <string name="timer_3s">3s</string>
+    <string name="timer_5s">5s</string>
+    <string name="timer_10s">10s</string>
+
+    <!-- Grid -->
+    <string name="grid_off">Off</string>
+    <string name="grid_thirds">3×3</string>
+    <string name="grid_golden">Golden</string>
+    <string name="grid_square">Square</string>
+
+    <!-- Filters -->
+    <string name="filter_none">Original</string>
+    <string name="filter_vivid">Vivid</string>
+    <string name="filter_mono">Mono</string>
+    <string name="filter_warm">Warm</string>
+    <string name="filter_cool">Cool</string>
+    <string name="filter_cinematic">Cinema</string>
+    <string name="filter_film">Film</string>
+
+    <!-- Pro controls -->
+    <string name="pro_badge">EXPERT</string>
+    <string name="pro_iso">ISO</string>
+    <string name="pro_shutter">SPEED</string>
+    <string name="pro_ev">EV</string>
+    <string name="pro_focus">FOCUS</string>
+    <string name="pro_wb">WB</string>
+    <string name="pro_auto">AUTO</string>
+    <string name="pro_raw">RAW</string>
+    <string name="pro_raw_jpg">RAW+JPG</string>
+    <string name="pro_jpg">JPG</string>
+    <string name="pro_histogram">HIST</string>
+    <string name="pro_peaking">PEAK</string>
+    <string name="pro_wb_auto">AUTO</string>
+    <string name="pro_wb_daylight">DAY</string>
+    <string name="pro_wb_cloudy">CLOUD</string>
+    <string name="pro_wb_tungsten">TUNG</string>
+    <string name="pro_wb_fluorescent">FLUO</string>
+    <string name="pro_wb_shade">SHADE</string>
+    <string name="pro_manual_unavailable">Manual sensor control not exposed by this camera hardware.</string>
+    <string name="pro_raw_unavailable">RAW/DNG capture is not supported on this lens.</string>
+    <string name="pro_focus_unavailable">Manual focus distance is not supported on this lens.</string>
+    <string name="pro_focus_near">MACRO</string>
+    <string name="pro_focus_far">∞</string>
+    <string name="pro_telemetry_unavailable">AE Active</string>
+
+    <!-- Video / Recording -->
+    <string name="video_switching_camera">Switching lens…</string>
+    <string name="video_merging_segments">Stitching continuous video…</string>
+    <string name="video_switch_segment_note">Lens switch uses segmented merge fallback</string>
+    <string name="video_paused">PAUSED</string>
+    <string name="video_audio_off">MIC OFF</string>
+    <string name="video_slowmo_hw">HIGH-SPEED</string>
+    <string name="video_slowmo_fallback">SOFTWARE FALLBACK</string>
+    <string name="video_timelapse_encoding">Encoding timelapse MP4…</string>
+    <string name="video_timelapse_frames">%1$d frames</string>
+    <string name="video_burst_count">Burst %1$d</string>
+
+    <!-- Creative modes -->
+    <string name="panorama_hint">Pan slowly across the scene and tap capture for each frame</string>
+    <string name="panorama_stitching">Stitching panorama…</string>
+    <string name="panorama_finish">Save</string>
+    <string name="panorama_frames">%1$d / %2$d</string>
+    <string name="doc_detected">Document detected — tap capture to crop &amp; enhance</string>
+    <string name="doc_searching">Align document inside the frame</string>
+    <string name="doc_saved">Enhanced document saved to Gallery</string>
+    <string name="qr_searching">Point at a QR code or barcode</string>
+    <string name="qr_copied">Copied to clipboard</string>
+    <string name="qr_type_url">Link</string>
+    <string name="qr_type_text">Text</string>
+    <string name="qr_type_wifi">Wi-Fi</string>
+    <string name="macro_hint">Close-up focus active</string>
+    <string name="macro_fallback">Digital close-up (no dedicated macro lens)</string>
+    <string name="extension_active">Hardware %1$s active</string>
+    <string name="extension_fallback">Standard processing fallback</string>
+    <string name="hdr_on">HDR ON</string>
+    <string name="hdr_off">HDR</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_title">Camera Access Required</string>
+    <string name="perm_camera_body">Z Camera uses your device camera solely to capture photos, record video, and scan codes locally on your device. No media leaves your phone unless you share it.</string>
+    <string name="perm_grant">Grant Access</string>
+    <string name="perm_open_settings">Open App Settings</string>
+    <string name="perm_audio_needed">Microphone permission enables audio recording in video modes.</string>
+
+    <!-- Errors & Status -->
+    <string name="error_camera_unavailable">Camera is currently unavailable or in use by another app.</string>
+    <string name="error_storage_low">Low storage space. Free up space before capturing.</string>
+    <string name="error_capture_failed">Capture failed: %1$s</string>
+    <string name="error_recording_failed">Recording failed: %1$s</string>
+    <string name="saved_photo">Photo saved</string>
+    <string name="saved_raw_photo">RAW+JPG saved</string>
+    <string name="saved_video">Video saved</string>
+    <string name="saved_panorama">Panorama saved</string>
+    <string name="saved_timelapse">Timelapse saved</string>
+    <string name="status_preview_starting">Initializing optics…</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">Gallery</string>
+    <string name="gallery_tab_all">All</string>
+    <string name="gallery_tab_photos">Photos</string>
+    <string name="gallery_tab_videos">Videos</string>
+    <string name="gallery_tab_albums">Albums</string>
+    <string name="gallery_tab_favorites">Favorites</string>
+    <string name="gallery_empty_title">No captures yet</string>
+    <string name="gallery_empty_body">Photos and videos captured with Z Camera appear here immediately.</string>
+    <string name="gallery_empty_fav_title">No favorites</string>
+    <string name="gallery_empty_fav_body">Tap the heart on any photo or video to pin it here.</string>
+    <string name="gallery_error">Unable to load media library.</string>
+    <string name="gallery_retry">Retry</string>
+    <string name="gallery_items_count">%1$d items</string>
+    <string name="delete_confirm_title">Delete this item?</string>
+    <string name="delete_confirm_body">This permanently removes the file from your device storage.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Done</string>
+    <string name="action_copy_report">Copy Report</string>
+    <string name="exif_title">Media Information</string>
+    <string name="exif_resolution">Resolution</string>
+    <string name="exif_size">File Size</string>
+    <string name="exif_date">Captured</string>
+    <string name="exif_camera">Device</string>
+    <string name="exif_iso">ISO</string>
+    <string name="exif_shutter">Shutter Speed</string>
+    <string name="exif_aperture">Aperture</string>
+    <string name="exif_focal">Focal Length</string>
+    <string name="exif_location">Location</string>
+    <string name="exif_path">Location Path</string>
+    <string name="exif_duration">Duration</string>
+    <string name="exif_mime">Format</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_cat_appearance">APPEARANCE</string>
+    <string name="settings_cat_photo">PHOTO</string>
+    <string name="settings_cat_video">VIDEO</string>
+    <string name="settings_cat_pro">PRO WORKSPACE</string>
+    <string name="settings_cat_general">GENERAL</string>
+
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+
+    <string name="settings_photo_quality">JPEG Quality</string>
+    <string name="quality_high">High (95%)</string>
+    <string name="quality_balanced">Balanced (85%)</string>
+    <string name="quality_compact">Compact (72%)</string>
+    <string name="settings_resolution">Photo Resolution</string>
+    <string name="res_max">Highest Supported</string>
+    <string name="settings_timer">Self-Timer</string>
+    <string name="settings_grid">Grid Overlay</string>
+    <string name="settings_horizon">Horizon Level</string>
+    <string name="settings_mirror_front">Save Front Photos Mirrored</string>
+    <string name="settings_capture_feedback">Haptic Shutter Feedback</string>
+    <string name="settings_geotag">Save Location Tag (Optional)</string>
+    <string name="settings_geotag_sub">Off by default. Uses coarse device location.</string>
+
+    <string name="settings_video_quality">Video Resolution</string>
+    <string name="settings_video_fps">Frame Rate Preference</string>
+    <string name="settings_video_stab">Video Stabilization</string>
+    <string name="settings_video_audio">Record Audio</string>
+    <string name="settings_timelapse_interval">Timelapse Interval</string>
+
+    <string name="settings_pro_histogram">Show Live Histogram</string>
+    <string name="settings_pro_peaking">Show Focus Peaking</string>
+    <string name="settings_pro_raw">Capture RAW+JPG When Supported</string>
+
+    <string name="settings_save_location">Save Location</string>
+    <string name="settings_save_location_value">DCIM/ZCamera &amp; Movies/ZCamera</string>
+    <string name="settings_storage">Storage Available</string>
+    <string name="settings_storage_detail">%1$s free of %2$s</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_permissions_sub">Manage camera, microphone, and location</string>
+    <string name="settings_capabilities">Camera Capabilities &amp; Diagnostics</string>
+    <string name="settings_capabilities_sub">Inspect hardware Camera2 levels, lenses &amp; feature matrix</string>
+    <string name="settings_about">About Z Camera</string>
+    <string name="settings_about_body">Z Camera v1.0.0\nNative Android CameraX + Camera2 hybrid camera.\nAll media stays locally on your device.</string>
+
+    <!-- Capabilities -->
+    <string name="caps_title">Device Capabilities</string>
+    <string name="caps_device_header">Hardware Profile</string>
+    <string name="caps_camera_header">Camera Lenses (%1$d)</string>
+    <string name="caps_matrix_header">Feature Matrix</string>
+    <string name="caps_status_implemented">IMPLEMENTED</string>
+    <string name="caps_status_verified">VERIFIED</string>
+    <string name="caps_status_unsupported">UNSUPPORTED</string>
+    <string name="caps_status_fallback">FALLBACK</string>
+    <string name="caps_lens_back">Rear</string>
+    <string name="caps_lens_front">Front</string>
+    <string name="caps_lens_external">External</string>
+    <string name="caps_hw_level">Hardware Level</string>
+    <string name="caps_manual_sensor">Manual Sensor</string>
+    <string name="caps_raw_dng">RAW/DNG</string>
+    <string name="caps_zoom">Zoom Range</string>
+    <string name="caps_iso_range">ISO Range</string>
+    <string name="caps_exposure_range">Exposure Time</string>
+    <string name="caps_min_focus">Min Focus Dist</string>
+    <string name="caps_max_photo">Max Photo Output</string>
+    <string name="caps_max_video">Max Video Output</string>
+    <string name="caps_high_speed">High-Speed FPS</string>
+    <string name="caps_concurrent">Concurrent Cams</string>
+    <string name="caps_extensions">Extensions</string>
+    <string name="caps_yes">Yes</string>
+    <string name="caps_no">No</string>
+    <string name="caps_none">None</string>
+    <string name="caps_copied">Diagnostics report copied</string>
+</resources>

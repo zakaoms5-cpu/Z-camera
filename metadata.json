@@ -1,0 +1,6 @@
+{
+  "name": "Z Camera",
+  "description": "Premium native Android hybrid camera inspired by Galaxy Camera and Expert RAW, with real CameraX/Camera2 manual controls, video switching, creative modes, gallery, and full Arabic/English RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
